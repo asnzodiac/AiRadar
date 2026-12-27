@@ -4,7 +4,7 @@ const urlsToCache = [
   "./Ai.html",
   "./map.html",
   "./AI/manifest.json",
-  "./icon-192.png",
+  "https://cdn.flightradar24.com/assets/airlines/logotypes/112.png",
   "./icon-512.png"
 ];
 
