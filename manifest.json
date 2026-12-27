@@ -2,7 +2,7 @@
   "name": "AI SEC OPS - COK",
   "short_name": "AI SEC OPS",
   "description": "Live arrivals, departures and turnaround .",
-  "start_url": "./AI/Ai.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b0b0d",
   "theme_color": "#0b0b0d",
