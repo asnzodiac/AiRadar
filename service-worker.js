@@ -1,10 +1,9 @@
-const CACHE_NAME = "ai-cok-cache-v5";
+const CACHE_NAME = "ai-cok-cache-v6";
 const urlsToCache = [
   "./",
   "./Ai.html",
   "./map.html",
   "./AI/manifest.json",
-  "./flight-follow.js",
   "./icon-192.png",
   "./icon-512.png"
 ];
